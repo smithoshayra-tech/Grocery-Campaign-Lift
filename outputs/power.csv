@@ -1,0 +1,13 @@
+analysis,weekly_sd,lift_to_detect,households_per_group
+Compare spend during campaign only,25.984805672688665,1,10600
+Compare spend during campaign only,25.984805672688665,2,2650
+Compare spend during campaign only,25.984805672688665,3,1178
+Compare spend during campaign only,25.984805672688665,5,424
+Difference in differences,16.722962574375806,1,4390
+Difference in differences,16.722962574375806,2,1098
+Difference in differences,16.722962574375806,3,488
+Difference in differences,16.722962574375806,5,176
+Adjust for pre-period behaviour,15.771333754492728,1,3905
+Adjust for pre-period behaviour,15.771333754492728,2,977
+Adjust for pre-period behaviour,15.771333754492728,3,434
+Adjust for pre-period behaviour,15.771333754492728,5,157

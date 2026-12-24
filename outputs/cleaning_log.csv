@@ -1,0 +1,8 @@
+step,line_count,sales
+0 raw transaction lines,1469307,4596039.58
+1 partial first week (1 Jan 2017),3098,8759.9
+2 outside calendar year 2017,534,1893.26
+3 fuel and coupon/misc lines (units are not items),17212,405499.34
+4 coupon department lines,409,650.24
+5 zero-value lines,10950,0.0
+9 lines kept,1437104,4179236.84

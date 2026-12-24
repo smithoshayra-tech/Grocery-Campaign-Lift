@@ -1,0 +1,7 @@
+pandas
+numpy
+pyreadr
+duckdb
+scikit-learn
+statsmodels
+matplotlib
